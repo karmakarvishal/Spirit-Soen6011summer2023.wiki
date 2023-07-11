@@ -19,3 +19,8 @@
 * As a student/candidate, I want to be able to browse job offers, so that I can find opportunities that match my skills and interests.
 * Once I find a suitable job offer, I should be able to view its details and apply for it by submitting my resume.
 * I should also receive confirmation of my application and be able to track the status of my applications.
+
+### Story #5 Student/Candidate - Registration and Login
+* As a student/candidate, I want to be able to create my profile on the portal.
+* Once I created my profile I should be able to login in to my account and get the access to all job posted.
+* I should also be able to manage my account activities.
