@@ -15,12 +15,9 @@
 * I should have the ability to shortlist candidates for further consideration and schedule interviews with them.
 * It is important that I can track the progress of each candidate throughout the selection process.
 
-### Story #4 Student/Candidate - Job Application
+### Story #4 Student/Candidate
+* As a student, I should be able to create my profile on the portal.
+* Once I created the profile I should be able to login into my student account and get access to all jobs posted.
 * As a student/candidate, I want to be able to browse job offers, so that I can find opportunities that match my skills and interests.
 * Once I find a suitable job offer, I should be able to view its details and apply for it by submitting my resume.
 * I should also receive confirmation of my application and be able to track the status of my applications.
-
-### Story #5 Student/Candidate - Registration and Login
-* As a student/candidate, I want to be able to create my profile on the portal.
-* Once I created my profile I should be able to login in to my account and get the access to all job posted.
-* I should also be able to manage my account activities.
