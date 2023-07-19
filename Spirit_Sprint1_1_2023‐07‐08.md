@@ -1,1 +1,34 @@
-[Spirit_Sprint1_1_2023-07-08.pdf](https://github.com/karmakarvishal/Spirit-Soen6011summer2023/files/12010398/Spirit_Sprint1_1_2023-07-08.pdf)
+[2023-07-08]
+
+# Meeting notes
+
+## Attending
+* Priyesh Arvindbhai Bhalala
+* Neha Deshmukh
+* Jay Dhanani
+* Vishal Karmakar
+* Simran Kaur
+* Vinay Sahrawat
+
+
+## Announcements
+* Task assignments
+* User stories assigned.
+* Technologies to be used.
+* Environment setup and configurations
+* Expertise of individuals
+
+
+## Discussion
+* Discussed and understood the main functionalities of the project. 
+* As per the requirements, we are going to implement three types of user roles. 
+* The roles and responsibilities of the user depend on the type i.e., Students, Employers and Admin have various accessibility.
+* Everyone discussed their background knowledge and is ready to learn new technologies we the team.
+* In this sprint we are going to provide the User Stories with description, roles, and responsibilities of each team member, and a few plans for the next sprint.
+
+
+## Roundtable
+* Neha and Simran are working on user stories and descriptions.
+* Priyesh is working on Team Member and Roles & Project Approach
+* Vinay, Jay, and Vishal are working on the Environment and database setup.
+
