@@ -1,6 +1,6 @@
 [2023-07-08]
 
-# Meeting notes
+# Meeting minutes
 
 ## Attending
 * Priyesh Arvindbhai Bhalala
