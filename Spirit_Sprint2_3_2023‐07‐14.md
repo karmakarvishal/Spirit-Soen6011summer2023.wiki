@@ -8,9 +8,10 @@
 * Timeline and next step
 ## Action items
 * Presented the two out of four core functionalities to the customer.
-* Gained valuable feedback and changes required to be made.
+* Received feedback and identified necessary changes to be implemented.
 * Discussion on resolution for major bug issues.
 ## Decision
-* Jay and Vinay will continue to work on minor bug issues
+* Jay and Vinay will collaborate to fix minor bug issues and ensure their resolution before the next meeting
+* The meeting concluded with valuable insights from the customer, which will significantly contribute to the product's overall success.
 
 
