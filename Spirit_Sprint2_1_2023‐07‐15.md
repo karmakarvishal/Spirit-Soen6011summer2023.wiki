@@ -3,20 +3,15 @@
 # Meeting minutes
 
 ## Attending
-* Priyesh Arvindbhai Bhalala
-* Neha Deshmukh
-* Jay Dhanani
-* Vishal Karmakar
-* Simran Kaur
-* Vinay Sahrawat
+* Priyesh, Neha, Jay, Vishal, Simran, Vinay
 
-## Announcements
+## Agenda items
 * Database design idea discussed.
 * Frontend and Backend page design discussed.
 * Two of the core features will be covered in this Sprint.
 * Email module is a bit challenging, but more people will work on it.
 
-## Discussion
+## Action items
 * We are going to develop the application with Employees and Student/Candidate profiles in this Sprint.
 * Various tables in the Database which are essential for 2 core features are defined.  
 * For the Backend side, we are going to create a database for the users first.
@@ -27,7 +22,7 @@
 * Candidates and employers will be able to edit their profiles.
 * Home pages for candidates and employers will be different with their respective rights and options.
 
-## Roundtable
+## Decisions
 * Jay and Vishal are working on the Backend.
 * Simran is working on the Email and attachment module.
 * Priyesh is working on the APIs that are needed for the application.
