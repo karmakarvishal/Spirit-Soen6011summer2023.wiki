@@ -18,3 +18,7 @@
 * I should be able to browse job offers and find opportunities that match my skills and interests.
 * Once I find a suitable job offer, I want to view its details and apply by submitting my resume.
 * I should receive confirmation of my application and be able to track the status of my applications.
+### Story #5 Job Seeker/Student - Message the Employer directly
+* As a job seeker/student, I should be able to access a direct message feature. So that I can contact the employer directly.
+* As a job seeker or student looking for employment opportunities, I want to have access to a direct message feature on the job search platform. 
+* This feature will allow me to easily and conveniently contact potential employers directly through private messaging.
