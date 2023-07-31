@@ -67,5 +67,3 @@ Testing is a crucial aspect of our development workflow, ensuring that the Caree
 For more information on testing or how to contribute to the testing efforts, please refer to the [CONTRIBUTING.md](https://github.com/your-username/career-platform/blob/main/CONTRIBUTING.md) file in the project's GitHub repository.
 
 ---
-
-Please customize the placeholders (e.g., `your-username`, `project-name`, etc.) with your actual project details. Additionally, include specific information about testing tools and processes used in your project to make the Wiki page more comprehensive and informative for contributors and other stakeholders.
