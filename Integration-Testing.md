@@ -1,4 +1,4 @@
-Summary of Integration Testing - CI/CD Workflow:
+Integration Testing - CI/CD Workflow:
 
 The provided YAML code represents a CI/CD workflow that consists of two jobs: "build" and "deploy." The workflow is triggered on every push to the main branch. It involves testing and deploying a Node.js application, including both frontend and backend components.
 
