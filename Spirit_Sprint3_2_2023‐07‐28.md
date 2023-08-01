@@ -14,8 +14,8 @@
 * Continuous Integration needs to be automated
 * Additional features should be assigned issue points
 ## Decisions
-* Vishal and Simran is working on Test Planning
+* Vishal and Simran are working on Test Planning
 * Vinay is working on UAT and Unit Tests
 * Jay is working on backend deployment
-* Priyesh and Neha are working on additional features and next Sprint's user stories steup
+* Priyesh and Neha are working on additional features and next Sprint's user stories setup
 
