@@ -19,7 +19,13 @@
 * Once I find a suitable job offer, I want to view its details and apply by submitting my resume.
 * I should receive confirmation of my application and be able to track the status of my applications.
 
-### Story #5 Job Seeker/Student - Message the Employer directly
+### Story #5 Job Seeker/Candidate - Message the Employer directly.  (Additional Feature)
 * As a job seeker/student, I should be able to access a direct message feature. So that I can contact the employer directly.
 * As a job seeker or student looking for employment opportunities, I want to have access to a direct message feature on the job search platform. 
 * This feature will allow me to easily and conveniently contact potential employers directly through private messaging.
+
+### Story #6 Job Seeker/Candidate - Resume Creation. (Additional Feature)
+* As a job seeker/candidate, I want to create my resume directly on the portal.
+* Additional resume creation feature must allow me to add all my personal details, employment history and educational background.
+* Also, I want to add more details of skills related to specific.
+* Personalised resume should be created based on filled details.
