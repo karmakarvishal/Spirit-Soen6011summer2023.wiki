@@ -1,4 +1,4 @@
-[2023-08-06]
+[2023-08-02]
 # Meeting minutes
 ## Attending
 * Priyesh, Neha, Jay, Vishal, Simran, Vinay
